@@ -1,5 +1,7 @@
 # Guia de AI Hub
 
+[Arquivo visual com legendas](docs/arquivo-visual.md)
+
 **Estado:** Em avaliação.
 
 Cópia pública com o mesmo percurso de arranque e teste.
